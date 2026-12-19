@@ -6,7 +6,7 @@ Graphics, icons and media for L.Winter Tech projects.
 
 - [LWT brand](#lwt-brand): logo and favicon
 - [Core](#core): 4 icons
-- [App](#app): 48 UI component icons
+- [App](#app): 48 UI component icons and 4 [alert icons](#alerts)
 - [Flags](#flags): 243 country flags
 
 ## LWT brand
@@ -98,6 +98,19 @@ Also includes [`favicon.ico`](images/icons/lwt/favicon.ico).
 <td align="center"><img src="images/icons/app/treemap.svg" width="32" alt="treemap"><br><sub>treemap</sub></td>
 <td align="center"><img src="images/icons/app/waterfall.svg" width="32" alt="waterfall"><br><sub>waterfall</sub></td>
 <td align="center"><img src="images/icons/app/whitespace.svg" width="32" alt="whitespace"><br><sub>whitespace</sub></td>
+</tr>
+</table>
+
+### Alerts
+
+`images/icons/app/`: 20×20 filled status icons with a white glyph. The background fill uses its own theme variable, so you can recolour each one: `var(--success, #22c55e)`, `var(--warning, #facc15)`, `var(--error, #ef4444)` and `var(--info, #3b82f6)`.
+
+<table>
+<tr>
+<td align="center"><img src="images/icons/app/success.svg" width="32" alt="success"><br><sub>success</sub></td>
+<td align="center"><img src="images/icons/app/warning.svg" width="32" alt="warning"><br><sub>warning</sub></td>
+<td align="center"><img src="images/icons/app/error.svg" width="32" alt="error"><br><sub>error</sub></td>
+<td align="center"><img src="images/icons/app/info.svg" width="32" alt="info"><br><sub>info</sub></td>
 </tr>
 </table>
 
